@@ -1,0 +1,14 @@
+This is a quilt queue of patches for the end-of-life 3.18.y stable kernel.
+
+Wait, if it's end of life, why is there a queue for patches?
+
+Please see the 3.18.140 release announcement for the details on how this
+is going to work:
+	https://lore.kernel.org/lkml/20190516150548.GA30718@kroah.com/
+
+Basically patches will be queued up here, and every few weeks I will
+commit them to the android-common 3.18 branch and flush these out.
+
+If you have any questions, or want some patches added to the 3.18
+android-common tree, please email me:
+	Greg Kroah-Hartman <greg@kroah.com>
