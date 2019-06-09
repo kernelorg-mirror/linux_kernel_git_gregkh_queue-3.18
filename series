@@ -68,4 +68,9 @@ ethtool-fix-potential-userspace-buffer-overflow.patch
 net-rds-fix-memory-leak-in-rds_ib_flush_mr_pool.patch
 pktgen-do-not-sleep-with-the-thread-lock-held.patch
 crypto-gcm-fix-error-return-code-in-crypto_gcm_create_common.patch
+fuse-fallocate-fix-return-with-locked-inode.patch
+genwqe-prevent-an-integer-overflow-in-the-ioctl.patch
+drm-gma500-cdv-check-vbt-config-bits-when-detecting-lvds-panels.patch
+fs-stream_open-opener-for-stream-like-files-so-that-read-and-write-can-run-simultaneously-without-deadlock.patch
+fuse-add-fopen_stream-to-use-stream_open.patch
 crypto-gcm-fix-incompatibility-between-gcm-and-gcm_base.patch
