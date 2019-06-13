@@ -1,1 +1,2 @@
 futex-fix-futex-lock-the-wrong-page.patch
+revert-bluetooth-align-minimum-encryption-key-size-for-le-and-br-edr-connections.patch
