@@ -4,3 +4,6 @@ signal-ptrace-don-t-leak-unitialized-kernel-memory-with-ptrace_peek_siginfo.patc
 i2c-acorn-fix-i2c-warning.patch
 bcache-fix-stack-corruption-by-preceding_key.patch
 asoc-cs42xx8-add-regcache-mask-dirty.patch
+usb-fix-chipmunk-like-voice-when-using-logitech-c270-for-recording-audio.patch
+usb-usb-storage-add-new-id-to-ums-realtek.patch
+usb-serial-pl2303-add-allied-telesis-vt-kit3.patch
