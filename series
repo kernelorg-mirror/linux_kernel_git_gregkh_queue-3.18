@@ -1,7 +1,3 @@
-0001-tcp-limit-payload-size-of-sacked-skbs.patch
-0002-tcp-tcp_fragment-should-apply-sane-memory-limits.patch
-0003-tcp-add-tcp_min_snd_mss-sysctl.patch
-0004-tcp-enforce-tcp_min_snd_mss-in-tcp_mtu_probing.patch
 alsa-seq-cover-unsubscribe_port-in-list_mutex.patch
 libata-extend-quirks-for-the-st1000lm024-drives-with-nolpm-quirk.patch
 signal-ptrace-don-t-leak-unitialized-kernel-memory-with-ptrace_peek_siginfo.patch
