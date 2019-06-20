@@ -12,4 +12,3 @@ be2net-fix-number-of-rx-queues-used-for-flow-hashing.patch
 ipv6-flowlabel-fl6_sock_lookup-must-use-atomic_inc_not_zero.patch
 lapb-fixed-leak-of-control-blocks.patch
 neigh-fix-use-after-free-read-in-pneigh_get_next.patch
-revert-crypto-crypto4xx-properly-set-iv-after-de-and-encrypt.patch
