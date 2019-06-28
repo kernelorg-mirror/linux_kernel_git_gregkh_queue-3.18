@@ -23,18 +23,17 @@ Signed-off-by: David S. Miller <davem@davemloft.net>
 Signed-off-by: Greg Kroah-Hartman <gregkh@linuxfoundation.org>
 
 ---
- net/ipv4/tcp_output.c |    3 ++-
- 1 file changed, 2 insertions(+), 1 deletion(-)
+ net/ipv4/tcp_output.c |    2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
 
 --- a/net/ipv4/tcp_output.c
 +++ b/net/ipv4/tcp_output.c
-@@ -1152,7 +1152,8 @@ int tcp_fragment(struct sock *sk, struct
+@@ -1152,7 +1152,7 @@ int tcp_fragment(struct sock *sk, struct
  	if (nsize < 0)
  		nsize = 0;
  
 -	if (unlikely((sk->sk_wmem_queued >> 1) > sk->sk_sndbuf)) {
-+	if (unlikely((sk->sk_wmem_queued >> 1) > sk->sk_sndbuf &&
-+		     tcp_queue != TCP_FRAG_IN_WRITE_QUEUE)) {
++	if (unlikely((sk->sk_wmem_queued >> 1) > sk->sk_sndbuf + 0x20000)) {
  		NET_INC_STATS(sock_net(sk), LINUX_MIB_TCPWQUEUETOOBIG);
  		return -ENOMEM;
  	}
