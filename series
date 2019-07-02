@@ -1,4 +1,4 @@
-tcp-refine-memory-limit-test-in-tcp_fragment.patch
+fs-binfmt_flat.c-make-load_flat_shared_library-work.patch
 tracing-silence-gcc-9-array-bounds-warning.patch
 input-uinput-add-compat-ioctl-number-translation-for-ui_-_ff_upload.patch
 apparmor-enforce-nullbyte-at-end-of-tag-string.patch
@@ -11,3 +11,8 @@ smb3-retry-on-status_insufficient_resources-instead-of-failing-write.patch
 cfg80211-fix-memory-leak-of-wiphy-device-name.patch
 perf-help-remove-needless-use-of-strncpy.patch
 abort-file_remove_privs-for-non-reg.-files.patch
+sctp-change-to-hold-sk-after-auth-shkey-is-created-successfully.patch
+team-always-enable-vlan-tx-offload.patch
+ipv4-use-return-value-of-inet_iif-for-__raw_v4_lookup-in-the-while-loop.patch
+bonding-always-enable-vlan-tx-offload.patch
+af_packet-block-execution-of-tasks-waiting-for-transmit-to-complete-in-af_packet.patch
