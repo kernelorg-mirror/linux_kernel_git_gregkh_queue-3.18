@@ -15,3 +15,7 @@ sctp-change-to-hold-sk-after-auth-shkey-is-created-successfully.patch
 team-always-enable-vlan-tx-offload.patch
 ipv4-use-return-value-of-inet_iif-for-__raw_v4_lookup-in-the-while-loop.patch
 bonding-always-enable-vlan-tx-offload.patch
+bluetooth-fix-faulty-expression-for-minimum-encryption-key-size-check.patch
+crypto-user-prevent-operating-on-larval-algorithms.patch
+alsa-seq-fix-incorrect-order-of-dest_client-dest_ports-arguments.patch
+lib-mpi-fix-karactx-leak-in-mpi_powm.patch
