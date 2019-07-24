@@ -1,4 +1,4 @@
-From 33b5b1783bcff0ca134b4d7b2b1e3da3d83b5f43 Mon Sep 17 00:00:00 2001
+From 26cf267767b46f0ea5c6312838085fa01c7a1b9c Mon Sep 17 00:00:00 2001
 From: Denis Efremov <efremov@ispras.ru>
 Date: Fri, 12 Jul 2019 21:55:20 +0300
 Subject: floppy: fix div-by-zero in setup_format_params
@@ -36,7 +36,7 @@ Signed-off-by: Greg Kroah-Hartman <gregkh@linuxfoundation.org>
 
 --- a/drivers/block/floppy.c
 +++ b/drivers/block/floppy.c
-@@ -2113,6 +2113,9 @@ static void setup_format_params(int trac
+@@ -2114,6 +2114,9 @@ static void setup_format_params(int trac
  	raw_cmd->kernel_data = floppy_track_buffer;
  	raw_cmd->length = 4 * F_SECT_PER_TRACK;
  
@@ -46,7 +46,7 @@ Signed-off-by: Greg Kroah-Hartman <gregkh@linuxfoundation.org>
  	/* allow for about 30ms for data transport per track */
  	head_shift = (F_SECT_PER_TRACK + 5) / 6;
  
-@@ -3235,6 +3238,8 @@ static int set_geometry(unsigned int cmd
+@@ -3236,6 +3239,8 @@ static int set_geometry(unsigned int cmd
  	/* sanity checking for parameters. */
  	if (g->sect <= 0 ||
  	    g->head <= 0 ||
