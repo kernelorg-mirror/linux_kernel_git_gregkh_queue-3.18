@@ -21,7 +21,6 @@ usb-handle-usb3-remote-wakeup-for-lpm-enabled-devices-correctly.patch
 dm-bufio-fix-deadlock-with-loop-device.patch
 bnx2x-prevent-load-reordering-in-tx-completion-processing.patch
 caif-hsi-fix-possible-deadlock-in-cfhsi_exit_module.patch
-ipv4-don-t-set-ipv6-only-flags-to-ipv4-addresses.patch
 net-bcmgenet-use-promisc-for-unsupported-filters.patch
 net-neigh-fix-multiple-neigh-timer-scheduling.patch
 sky2-disable-msi-on-asus-p6t.patch
@@ -29,5 +28,9 @@ net-bridge-stp-don-t-cache-eth-dest-pointer-before-skb-pull.patch
 netrom-fix-a-memory-leak-in-nr_rx_frame.patch
 netrom-hold-sock-when-setting-skb-destructor.patch
 net-bridge-mcast-fix-stale-ipv6-hdr-pointer-when-handling-v6-query.patch
-net-make-skb_dst_force-return-true-when-dst-is-refcounted.patch
 elevator-fix-truncation-of-icq_cache_name.patch
+usb-wusbcore-fix-unbalanced-get-put-cluster_id.patch
+usb-pci-quirks-correct-amd-pll-quirk-detection.patch
+x86-sysfb_efi-add-quirks-for-some-devices-with-swapped-width-and-height.patch
+hpet-fix-division-by-zero-in-hpet_time_div.patch
+powerpc-tm-fix-oops-on-sigreturn-on-systems-without-tm.patch
