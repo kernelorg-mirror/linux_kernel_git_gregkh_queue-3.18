@@ -17,8 +17,8 @@ Tested-by: Martin Weinelt <martin@linuxlounge.net>
 Signed-off-by: David S. Miller <davem@davemloft.net>
 Signed-off-by: Greg Kroah-Hartman <gregkh@linuxfoundation.org>
 ---
- net/bridge/br_multicast.c |    3 +--
- 1 file changed, 1 insertion(+), 2 deletions(-)
+ net/bridge/br_multicast.c |    7 +++----
+ 1 file changed, 3 insertions(+), 4 deletions(-)
 
 --- a/net/bridge/br_multicast.c
 +++ b/net/bridge/br_multicast.c
@@ -30,7 +30,24 @@ Signed-off-by: Greg Kroah-Hartman <gregkh@linuxfoundation.org>
  	struct mld_msg *mld;
  	struct net_bridge_mdb_entry *mp;
  	struct mld2_query *mld2q;
-@@ -1366,7 +1365,7 @@ static int br_ip6_multicast_query(struct
+@@ -1328,7 +1327,7 @@ static int br_ip6_multicast_query(struct
+ 		goto out;
+ 
+ 	/* RFC2710+RFC3810 (MLDv1+MLDv2) require link-local source addresses */
+-	if (!(ipv6_addr_type(&ip6h->saddr) & IPV6_ADDR_LINKLOCAL)) {
++	if (!(ipv6_addr_type(&ipv6_hdr(skb)->saddr) & IPV6_ADDR_LINKLOCAL)) {
+ 		err = -EINVAL;
+ 		goto out;
+ 	}
+@@ -1359,14 +1358,14 @@ static int br_ip6_multicast_query(struct
+ 	/* RFC2710+RFC3810 (MLDv1+MLDv2) require the multicast link layer
+ 	 * all-nodes destination address (ff02::1) for general queries
+ 	 */
+-	if (is_general_query && !ipv6_addr_is_ll_all_nodes(&ip6h->daddr)) {
++	if (is_general_query && !ipv6_addr_is_ll_all_nodes(&ipv6_hdr(skb)->daddr)) {
+ 		err = -EINVAL;
+ 		goto out;
+ 	}
  
  	if (is_general_query) {
  		saddr.proto = htons(ETH_P_IPV6);

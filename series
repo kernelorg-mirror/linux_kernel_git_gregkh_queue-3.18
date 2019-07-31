@@ -34,3 +34,5 @@ usb-pci-quirks-correct-amd-pll-quirk-detection.patch
 x86-sysfb_efi-add-quirks-for-some-devices-with-swapped-width-and-height.patch
 hpet-fix-division-by-zero-in-hpet_time_div.patch
 powerpc-tm-fix-oops-on-sigreturn-on-systems-without-tm.patch
+scsi-mvsas-fix-command_active-typo.patch
+binder-fix-possible-uaf-when-freeing-buffer.patch
