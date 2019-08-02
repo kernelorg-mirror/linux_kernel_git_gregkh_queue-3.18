@@ -36,3 +36,8 @@ hpet-fix-division-by-zero-in-hpet_time_div.patch
 powerpc-tm-fix-oops-on-sigreturn-on-systems-without-tm.patch
 scsi-mvsas-fix-command_active-typo.patch
 binder-fix-possible-uaf-when-freeing-buffer.patch
+isdn-hfcsusb-checking-idx-of-ep-configuration.patch
+media-cpia2_usb-first-wake-up-then-free-in-disconnect.patch
+media-radio-raremono-change-devm_k-alloc-to-k-alloc.patch
+staging-comedi-dt282x-fix-a-null-pointer-deref-on-interrupt.patch
+drivers-pps-pps.c-clear-offset-flags-in-pps_setparams-ioctl.patch
