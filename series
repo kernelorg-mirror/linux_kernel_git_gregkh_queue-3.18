@@ -41,3 +41,4 @@ media-cpia2_usb-first-wake-up-then-free-in-disconnect.patch
 media-radio-raremono-change-devm_k-alloc-to-k-alloc.patch
 staging-comedi-dt282x-fix-a-null-pointer-deref-on-interrupt.patch
 drivers-pps-pps.c-clear-offset-flags-in-pps_setparams-ioctl.patch
+selinux-fix-memory-leak-in-policydb_init.patch
