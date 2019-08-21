@@ -22,6 +22,5 @@ usb-cdc-acm-make-sure-a-refcount-is-taken-early-enough.patch
 usb-serial-option-add-motorola-modem-uarts.patch
 input-psmouse-fix-build-error-of-multiple-definition.patch
 net-packet-fix-race-in-tpacket_snd.patch
-xen-netback-reset-nr_frags-before-freeing-skb.patch
 sctp-fix-the-transport-error_count-check.patch
 bonding-add-vlan-tx-offload-to-hw_enc_features.patch

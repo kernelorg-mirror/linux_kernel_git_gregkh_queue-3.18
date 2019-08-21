@@ -44,22 +44,19 @@ Acked-by: Jay Vosburgh <jay.vosburgh@canonical.com>
 Signed-off-by: David S. Miller <davem@davemloft.net>
 Signed-off-by: Greg Kroah-Hartman <gregkh@linuxfoundation.org>
 ---
- drivers/net/bonding/bond_main.c | 2 ++
- 1 file changed, 2 insertions(+)
+ drivers/net/bonding/bond_main.c |    4 +++-
+ 1 file changed, 3 insertions(+), 1 deletion(-)
 
-diff --git a/drivers/net/bonding/bond_main.c b/drivers/net/bonding/bond_main.c
-index be0b785becd0..8f14f85b8e95 100644
 --- a/drivers/net/bonding/bond_main.c
 +++ b/drivers/net/bonding/bond_main.c
-@@ -1102,6 +1102,8 @@ static void bond_compute_features(struct bonding *bond)
+@@ -1054,7 +1054,9 @@ static void bond_compute_features(struct
+ 
  done:
  	bond_dev->vlan_features = vlan_features;
- 	bond_dev->hw_enc_features = enc_features | NETIF_F_GSO_ENCAP_ALL |
+-	bond_dev->hw_enc_features = enc_features;
++	bond_dev->hw_enc_features = enc_features |
 +				    NETIF_F_HW_VLAN_CTAG_TX |
-+				    NETIF_F_HW_VLAN_STAG_TX |
- 				    NETIF_F_GSO_UDP_L4;
++				    NETIF_F_HW_VLAN_STAG_TX;
+ 	bond_dev->hard_header_len = max_hard_header_len;
  	bond_dev->gso_max_segs = gso_max_segs;
  	netif_set_gso_max_size(bond_dev, gso_max_size);
--- 
-2.20.1
-
