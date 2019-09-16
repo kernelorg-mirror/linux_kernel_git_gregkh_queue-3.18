@@ -1,3 +1,4 @@
 alsa-hda-fix-potential-endless-loop-at-applying-quirks.patch
 alsa-hda-realtek-fix-overridden-device-specific-initialization.patch
-sched-fair-don-t-assign-runtime-for-throttled-cfs_rq.patch
+xfrm-clean-up-xfrm-protocol-checks.patch
+vhost-make-sure-log_num-in_num.patch
