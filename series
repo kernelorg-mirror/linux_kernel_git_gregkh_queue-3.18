@@ -6,3 +6,4 @@ sctp-fix-the-link-time-qualifier-of-sctp_ctrlsock_exit.patch
 sctp-use-transport-pf_retrans-in-sctp_do_8_2_transport_strike.patch
 tcp-fix-tcp_ecn_withdraw_cwr-to-clear-tcp_ecn_queue_cwr.patch
 tun-fix-use-after-free-when-register-netdev-failed.patch
+genirq-prevent-null-pointer-dereference-in-resend_irqs.patch
