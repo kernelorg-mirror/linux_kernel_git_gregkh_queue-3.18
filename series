@@ -10,3 +10,5 @@ genirq-prevent-null-pointer-dereference-in-resend_irqs.patch
 crypto-talitos-check-aes-key-size.patch
 crypto-talitos-check-data-blocksize-in-ablkcipher.patch
 media-tm6000-double-free-if-usb-disconnect-while-streaming.patch
+kvm-coalesced_mmio-add-bounds-checking.patch
+mwifiex-fix-three-heap-overflow-at-parsing-element-in-cfg80211_ap_settings.patch
