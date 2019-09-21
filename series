@@ -12,3 +12,6 @@ crypto-talitos-check-data-blocksize-in-ablkcipher.patch
 media-tm6000-double-free-if-usb-disconnect-while-streaming.patch
 kvm-coalesced_mmio-add-bounds-checking.patch
 mwifiex-fix-three-heap-overflow-at-parsing-element-in-cfg80211_ap_settings.patch
+floppy-fix-usercopy-direction.patch
+media-technisat-usb2-break-out-of-loop-at-end-of-buffer.patch
+net_sched-let-qdisc_put-accept-null-pointer.patch
