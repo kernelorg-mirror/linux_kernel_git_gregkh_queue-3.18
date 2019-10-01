@@ -2,3 +2,4 @@ hid-prodikeys-fix-general-protection-fault-during-probe.patch
 hid-lg-make-transfer-buffers-dma-capable.patch
 hid-hidraw-fix-invalid-read-in-hidraw_ioctl.patch
 mtd-cfi_cmdset_0002-use-chip_good-to-retry-in-do_write_oneword.patch
+asoc-fsl-fix-of-node-refcount-unbalance-in-fsl_ssi_probe_from_dt.patch
