@@ -31,3 +31,4 @@ usb-legousbtower-fix-potential-null-deref-on-disconnect.patch
 usb-legousbtower-fix-open-after-failed-reset-request.patch
 usb-legousbtower-fix-use-after-free-on-release.patch
 iio-adc-ad799x-fix-probe-error-handling.patch
+cifs-gracefully-handle-queryinfo-errors-during-open.patch
