@@ -32,3 +32,5 @@ usb-legousbtower-fix-open-after-failed-reset-request.patch
 usb-legousbtower-fix-use-after-free-on-release.patch
 iio-adc-ad799x-fix-probe-error-handling.patch
 cifs-gracefully-handle-queryinfo-errors-during-open.patch
+media-stkwebcam-fix-runtime-pm-after-driver-unbind.patch
+tracing-get-trace_array-reference-for-available_tracers-files.patch
