@@ -9,3 +9,9 @@ scsi-core-try-to-get-module-before-removing-device.patch
 asoc-rsnd-reinitialize-bit-clock-inversion-flag-for-every-format-setting.patch
 cfg80211-wext-avoid-copying-malformed-ssids.patch
 mac80211-reject-malformed-ssid-elements.patch
+mm-slub-fix-a-deadlock-in-show_slab_objects.patch
+parisc-fix-vmap-memory-leak-in-ioremap-iounmap.patch
+cifs-avoid-using-mid-0xffff.patch
+memstick-jmb38x_ms-fix-an-error-handling-path-in-jmb38x_ms_probe.patch
+xen-netback-fix-error-path-of-xenvif_connect_data.patch
+pci-pm-fix-pci_power_up.patch
