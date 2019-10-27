@@ -1,2 +1,11 @@
 sctp-change-sctp_prot-.no_autobind-with-true.patch
 net-avoid-potential-infinite-loop-in-tc_ctl_action.patch
+usb-legousbtower-fix-memleak-on-disconnect.patch
+usb-udc-lpc32xx-fix-bad-bit-shift-operation.patch
+usb-serial-ti_usb_3410_5052-fix-port-close-races.patch
+usb-ldusb-fix-memleak-on-disconnect.patch
+usb-ldusb-fix-read-info-leaks.patch
+scsi-core-try-to-get-module-before-removing-device.patch
+asoc-rsnd-reinitialize-bit-clock-inversion-flag-for-every-format-setting.patch
+cfg80211-wext-avoid-copying-malformed-ssids.patch
+mac80211-reject-malformed-ssid-elements.patch
