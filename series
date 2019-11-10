@@ -1,0 +1,3 @@
+cdc-ncm-handle-incomplete-transfer-of-mtu.patch
+net-fix-data-race-in-neigh_event_send.patch
+nfc-netlink-fix-double-device-reference-drop.patch
