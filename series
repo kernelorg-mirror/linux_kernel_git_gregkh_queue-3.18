@@ -17,3 +17,13 @@ can-peak_usb-fix-a-potential-out-of-sync-while-decoding-packets.patch
 can-gs_usb-gs_can_open-prevent-memory-leak.patch
 can-peak_usb-fix-slab-info-leak.patch
 drivers-usb-usbip-add-missing-break-statement-to-switch.patch
+pci-tegra-enable-relaxed-ordering-only-for-tegra20-tegra30.patch
+bonding-fix-unexpected-iff_bonding-bit-unset.patch
+scsi-qla2xxx-fixup-incorrect-usage-of-host_byte.patch
+scsi-lpfc-honor-module-parameter-lpfc_use_adisc.patch
+ipvs-move-old_secure_tcp-into-struct-netns_ipvs.patch
+usb-fsl-check-memory-resource-before-releasing-it.patch
+usb-gadget-udc-atmel-fix-interrupt-storm-in-fifo-mod.patch
+usb-skip-endpoints-with-0-maxpacket-length.patch
+scsi-qla2xxx-stop-timer-in-shutdown-path.patch
+can-flexcan-disable-completely-the-ecc-mechanism.patch
