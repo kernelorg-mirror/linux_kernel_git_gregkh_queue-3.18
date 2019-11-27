@@ -3,3 +3,11 @@ sfc-only-cancel-the-pps-workqueue-if-it-exists.patch
 net-sched-act_pedit-fix-warn-in-the-traffic-path.patch
 net-rtnetlink-prevent-underflows-in-do_setvfinfo.patch
 mm-ksm.c-don-t-warn-if-page-is-still-mapped-in-remove_stable_node.patch
+bluetooth-fix-invalid-free-in-bcsp_close.patch
+ath9k_hw-fix-uninitialized-variable-data.patch
+media-vivid-set-vid_cap_streaming-and-vid_out_streaming-to-true.patch
+media-vivid-fix-wrong-locking-that-causes-race-conditions-on-streaming-stop.patch
+cpufreq-add-null-checks-to-show-and-store-methods-of-cpufreq.patch
+media-b2c2-flexcop-usb-add-sanity-checking.patch
+media-cxusb-detect-cxusb_ctrl_msg-error-in-query.patch
+media-imon-invalid-dereference-in-imon_touch_event.patch
