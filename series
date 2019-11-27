@@ -11,3 +11,7 @@ cpufreq-add-null-checks-to-show-and-store-methods-of-cpufreq.patch
 media-b2c2-flexcop-usb-add-sanity-checking.patch
 media-cxusb-detect-cxusb_ctrl_msg-error-in-query.patch
 media-imon-invalid-dereference-in-imon_touch_event.patch
+usb-serial-cp201x-support-mark-10-digital-force-gauge.patch
+appledisplay-fix-error-handling-in-the-scheduled-work.patch
+usb-serial-mos7840-add-usb-id-to-support-moxa-uport-2210.patch
+usb-serial-mos7840-fix-remote-wakeup.patch
