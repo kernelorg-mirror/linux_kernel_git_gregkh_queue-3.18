@@ -5,3 +5,8 @@ serial-serial_core-perform-null-checks-for-break_ctl-ops.patch
 serial-ifx6x60-add-missed-pm_runtime_disable.patch
 fuse-verify-nlink.patch
 fuse-verify-attributes.patch
+alsa-pcm-oss-avoid-potential-buffer-overflows.patch
+x86-pci-avoid-amd-fch-xhci-usb-pme-from-d0-defect.patch
+tty-vt-keyboard-reject-invalid-keycodes.patch
+can-slcan-fix-use-after-free-read-in-slcan_open.patch
+jbd2-fix-possible-overflow-in-jbd2_log_space_left.patch
