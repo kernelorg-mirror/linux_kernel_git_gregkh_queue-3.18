@@ -1,3 +1,4 @@
+revert-mmc-sdhci-fix-incorrect-switch-to-hs-mode.patch
 usb-gadget-u_serial-add-missing-port-entry-locking.patch
 tty-serial-msm_serial-fix-flow-control.patch
 serial-pl011-fix-dma-flush_buffer.patch
