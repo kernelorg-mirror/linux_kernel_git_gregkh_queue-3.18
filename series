@@ -68,3 +68,7 @@ alsa-pcm-avoid-possible-info-leaks-from-pcm-stream-buffers.patch
 alsa-hda-ca0132-keep-power-on-during-processing-dsp-response.patch
 alsa-hda-ca0132-avoid-endless-loop.patch
 
+af_packet-set-defaule-value-for-tmo.patch
+mod_devicetable-fix-phy-module-format.patch
+net-qlogic-fix-error-paths-in-ql_alloc_large_buffers.patch
+sctp-fully-initialize-v4-addr-in-some-functions.patch
