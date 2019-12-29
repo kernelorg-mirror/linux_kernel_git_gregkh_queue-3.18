@@ -62,7 +62,7 @@ Signed-off-by: Greg Kroah-Hartman <gregkh@linuxfoundation.org>
 
 --- a/mm/shmem.c
 +++ b/mm/shmem.c
-@@ -2077,7 +2077,7 @@ static long shmem_fallocate(struct file
+@@ -2079,7 +2079,7 @@ static long shmem_fallocate(struct file
  		}
  
  		shmem_falloc.waitq = &shmem_falloc_waitq;
