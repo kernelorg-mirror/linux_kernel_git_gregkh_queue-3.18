@@ -1,12 +1,8 @@
-dm-btree-increase-rebalance-threshold-in-__rebalance2.patch
-
-# newer stuff
 btrfs-do-not-leak-reloc-root-if-we-fail-to-read-the-fs-root.patch
 btrfs-handle-enoent-in-btrfs_uuid_tree_iterate.patch
 alsa-pcm-avoid-possible-info-leaks-from-pcm-stream-buffers.patch
 alsa-hda-ca0132-keep-power-on-during-processing-dsp-response.patch
 alsa-hda-ca0132-avoid-endless-loop.patch
-
 af_packet-set-defaule-value-for-tmo.patch
 mod_devicetable-fix-phy-module-format.patch
 net-qlogic-fix-error-paths-in-ql_alloc_large_buffers.patch
@@ -15,4 +11,3 @@ usbip-fix-error-path-of-vhci_recv_ret_submit.patch
 usb-ehci-do-not-return-epipe-when-hub-is-disconnected.patch
 ext4-check-for-directory-entries-too-close-to-block-end.patch
 powerpc-irq-fix-stack-overflow-verification.patch
-
