@@ -1,42 +1,4 @@
-staging-rtl8188eu-fix-interface-sanity-check.patch
-staging-rtl8712-fix-interface-sanity-check.patch
-staging-gigaset-fix-general-protection-fault-on-probe.patch
-staging-gigaset-fix-illegal-free-on-probe-errors.patch
-staging-gigaset-add-endpoint-type-sanity-check.patch
-xhci-increase-sts_halt-timeout-in-xhci_suspend.patch
-usb-atm-ueagle-atm-add-missing-endpoint-check.patch
-usb-idmouse-fix-interface-sanity-checks.patch
-usb-serial-io_edgeport-fix-epic-endpoint-lookup.patch
-usb-adutux-fix-interface-sanity-check.patch
-usb-core-urb-fix-urb-structure-initialization-function.patch
-usb-mon-fix-a-deadlock-in-usbmon-between-mmap-and-read.patch
-mtd-spear_smi-fix-write-burst-mode.patch
-rtlwifi-rtl8192de-fix-missing-code-to-retrieve-rx-buffer-address.patch
-rtlwifi-rtl8192de-fix-missing-callback-that-tests-for-hw-release-of-buffer.patch
-rtlwifi-rtl8192de-fix-missing-enable-interrupt-flag.patch
-lib-raid6-fix-awk-build-warnings.patch
-asoc-jack-fix-null-pointer-dereference-in-snd_soc_jack_report.patch
-ar5523-check-null-before-memcpy-in-ar5523_cmd.patch
-media-radio-wl1273-fix-interrupt-masking-on-release.patch
-cpuidle-do-not-unset-the-driver-if-it-is-there-already.patch
-acpi-bus-fix-null-pointer-check-in-acpi_bus_get_private_data.patch
-acpi-pm-avoid-attaching-acpi-pm-domain-to-certain-devices.patch
-pinctrl-samsung-fix-device-node-refcount-leaks-in-init-code.patch
-powerpc-allow-64bit-vdso-__kernel_sync_dicache-to-work-across-ranges-4gb.patch
-quota-check-that-quota-is-not-dirty-before-release.patch
-quota-fix-livelock-in-dquot_writeback_dquots.patch
-mm-shmem.c-cast-the-type-of-unmap_start-to-u64.patch
-net-bridge-deny-dev_set_mac_address-when-unregistering.patch
-tcp-md5-fix-potential-overestimation-of-tcp-option-space.patch
-inet-protect-against-too-small-mtu-values.patch
-pci-fix-intel-acs-quirk-updcr-register-address.patch
-pci-msi-fix-incorrect-msi-x-masking-on-resume.patch
-xtensa-fix-tlb-sanity-checker.patch
-cifs-respect-o_sync-and-o_direct-flags-during-reconnect.patch
-arm-dts-s3c64xx-fix-init-order-of-clock-providers.patch
-arm-tegra-fix-flow_ctlr_halt-register-clobbering-by-tegra_resume.patch
 dm-btree-increase-rebalance-threshold-in-__rebalance2.patch
-drm-radeon-fix-r1xx-r2xx-register-checker-for-pot-textures.patch
 
 # newer stuff
 btrfs-do-not-leak-reloc-root-if-we-fail-to-read-the-fs-root.patch
@@ -51,4 +13,6 @@ net-qlogic-fix-error-paths-in-ql_alloc_large_buffers.patch
 sctp-fully-initialize-v4-addr-in-some-functions.patch
 usbip-fix-error-path-of-vhci_recv_ret_submit.patch
 usb-ehci-do-not-return-epipe-when-hub-is-disconnected.patch
+ext4-check-for-directory-entries-too-close-to-block-end.patch
+powerpc-irq-fix-stack-overflow-verification.patch
 
