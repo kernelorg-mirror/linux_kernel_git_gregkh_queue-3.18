@@ -70,3 +70,6 @@ af_packet-set-defaule-value-for-tmo.patch
 mod_devicetable-fix-phy-module-format.patch
 net-qlogic-fix-error-paths-in-ql_alloc_large_buffers.patch
 sctp-fully-initialize-v4-addr-in-some-functions.patch
+usbip-fix-error-path-of-vhci_recv_ret_submit.patch
+usb-ehci-do-not-return-epipe-when-hub-is-disconnected.patch
+
