@@ -11,3 +11,8 @@ usbip-fix-error-path-of-vhci_recv_ret_submit.patch
 usb-ehci-do-not-return-epipe-when-hub-is-disconnected.patch
 ext4-check-for-directory-entries-too-close-to-block-end.patch
 powerpc-irq-fix-stack-overflow-verification.patch
+make-filldir-verify-the-directory-entry-filename-is-valid.patch
+filldir-remove-warn_on_once-for-bad-directory-entries.patch
+netfilter-ebtables-compat-reject-all-padding-in-matches-watchers.patch
+6pack-mkiss-fix-possible-deadlock.patch
+net-icmp-fix-data-race-in-cmp_global_allow.patch
