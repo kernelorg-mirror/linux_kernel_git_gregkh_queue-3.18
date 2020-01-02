@@ -1,7 +1,6 @@
 btrfs-do-not-leak-reloc-root-if-we-fail-to-read-the-fs-root.patch
 btrfs-handle-enoent-in-btrfs_uuid_tree_iterate.patch
 alsa-pcm-avoid-possible-info-leaks-from-pcm-stream-buffers.patch
-alsa-hda-ca0132-keep-power-on-during-processing-dsp-response.patch
 alsa-hda-ca0132-avoid-endless-loop.patch
 af_packet-set-defaule-value-for-tmo.patch
 mod_devicetable-fix-phy-module-format.patch
@@ -16,3 +15,4 @@ filldir-remove-warn_on_once-for-bad-directory-entries.patch
 netfilter-ebtables-compat-reject-all-padding-in-matches-watchers.patch
 6pack-mkiss-fix-possible-deadlock.patch
 net-icmp-fix-data-race-in-cmp_global_allow.patch
+tcp-do-not-send-empty-skb-from-tcp_write_xmit.patch
